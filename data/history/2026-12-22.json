@@ -2,7 +2,7 @@
   "version": 2,
   "source": "BCRA — Régimen de Transparencia",
   "sourceUrl": "https://api.bcra.gob.ar/transparencia/v1.0/Prestamos/Personales",
-  "retrievedAt": "2026-12-22T03:25:04.425Z",
+  "retrievedAt": "2026-12-23T02:40:15.603Z",
   "rawProductCount": 2497,
   "productCount": 580,
   "scope": "Préstamos personales del BCRA deduplicados por entidad, tipo normalizado, beneficiario, moneda y tipo de tasa. Dentro de cada grupo se conserva la menor CFTEA disponible.",
@@ -10026,33 +10026,32 @@
       "variants": 9
     },
     {
-      "id": "0a1cef99cd320c5b",
+      "id": "33745d83d0687a88",
       "entityCode": 70212,
       "entity": "CREDI-PAZ S.A.",
-      "infoDate": "2026-10-15",
+      "infoDate": "2026-12-21",
       "name": "PRESTAMOS PERSONALES",
-      "shortName": "CPE",
+      "shortName": "PRESTAMOS PERSONALES",
       "currency": "Pesos",
       "minAmount": 50000,
       "maxAmount": 3500000,
-      "maxTermMonths": 24,
-      "minMonthlyIncome": 350000,
+      "maxTermMonths": 15,
+      "minMonthlyIncome": 450000,
       "minEmploymentMonths": 6,
       "maxAge": 80,
       "installmentIncomeRatioPct": 20,
       "beneficiary": "Todos los beneficiarios",
       "maxPrepaymentFeePct": 0,
-      "teaPct": 689.73,
+      "teaPct": 773.78,
       "rateType": "Fija",
-      "cfteaPct": 834.58,
-      "initialInstallmentPer10000": 131000,
+      "cfteaPct": 773.78,
+      "initialInstallmentPer10000": 212100,
       "territory": "0",
       "moreInfo": null,
       "loanType": "Préstamo personal",
       "loanTypeKey": "personal-general",
       "aliases": [
-        "PRESTAMOS PERSONALES",
-        "CPE"
+        "PRESTAMOS PERSONALES"
       ],
       "variants": 1
     },
@@ -18294,9 +18293,9 @@
       "loanType": "Personal empleados",
       "loanTypeKey": "personal-empleados",
       "aliases": [
-        "PRESTAMOS EN ECOMMERCE",
+        "PRESTAMOS EN SUCURSAL",
         "CONSUMO",
-        "PRESTAMOS EN SUCURSAL"
+        "PRESTAMOS EN ECOMMERCE"
       ],
       "variants": 7
     },
