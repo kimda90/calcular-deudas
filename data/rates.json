@@ -2,7 +2,7 @@
   "version": 2,
   "source": "BCRA — Régimen de Transparencia",
   "sourceUrl": "https://api.bcra.gob.ar/transparencia/v1.0/Prestamos/Personales",
-  "retrievedAt": "2026-12-25T02:41:08.073Z",
+  "retrievedAt": "2026-12-26T02:28:56.231Z",
   "rawProductCount": 2497,
   "productCount": 580,
   "scope": "Préstamos personales del BCRA deduplicados por entidad, tipo normalizado, beneficiario, moneda y tipo de tasa. Dentro de cada grupo se conserva la menor CFTEA disponible.",
@@ -1445,8 +1445,6 @@
       "loanType": "Personal empleados",
       "loanTypeKey": "personal-empleados",
       "aliases": [
-        "PRESTAMOS GOB DE LA CIUDAD",
-        "GCBA",
         "PRESTAMOS A RETIRADOS DE LAS FUERZAS DE SEGURIDAD",
         "RETIRADOS DE FFSS",
         "PRESTAMOS MUNICIPALES DE GRAL PUEYRREDON",
@@ -1458,7 +1456,9 @@
         "PRESTAMOS EMP DEL PODER JUDICIAL DE LA NACION",
         "PODER JUDICIAL DE LA NACI",
         "PRESTAMOS DEC 1412",
-        "DEC 1412"
+        "DEC 1412",
+        "PRESTAMOS GOB DE LA CIUDAD",
+        "GCBA"
       ],
       "variants": 7
     },
@@ -7648,13 +7648,13 @@
       "rateType": "Fija",
       "cfteaPct": 305.72,
       "initialInstallmentPer10000": 124146,
-      "territory": "15",
+      "territory": "1",
       "moreInfo": null,
       "loanType": "Personal empleados",
       "loanTypeKey": "personal-empleados",
       "aliases": [
-        "CREDITO TRADICIONAL",
-        "PRESTAMOS PERSONALES"
+        "PRESTAMOS PERSONALES",
+        "CREDITO TRADICIONAL"
       ],
       "variants": 117
     },
@@ -7679,7 +7679,7 @@
       "rateType": "Fija",
       "cfteaPct": 305.72,
       "initialInstallmentPer10000": 124146,
-      "territory": "21",
+      "territory": "5",
       "moreInfo": null,
       "loanType": "Personal monotributistas/autónomos",
       "loanTypeKey": "personal-monotributistas",
@@ -18325,9 +18325,9 @@
       "loanType": "Personal empleados",
       "loanTypeKey": "personal-empleados",
       "aliases": [
-        "PRESTAMOS EN ECOMMERCE",
+        "PRESTAMOS EN SUCURSAL",
         "CONSUMO",
-        "PRESTAMOS EN SUCURSAL"
+        "PRESTAMOS EN ECOMMERCE"
       ],
       "variants": 7
     },
@@ -18357,9 +18357,9 @@
       "loanType": "Personal monotributistas/autónomos",
       "loanTypeKey": "personal-monotributistas",
       "aliases": [
-        "PRESTAMOS EN ECOMMERCE",
+        "PRESTAMOS EN SUCURSAL",
         "CONSUMO",
-        "PRESTAMOS EN SUCURSAL"
+        "PRESTAMOS EN ECOMMERCE"
       ],
       "variants": 7
     },
@@ -18389,9 +18389,9 @@
       "loanType": "Préstamo personal",
       "loanTypeKey": "personal-general",
       "aliases": [
-        "PRESTAMOS EN SUCURSAL",
+        "PRESTAMOS EN ECOMMERCE",
         "CONSUMO",
-        "PRESTAMOS EN ECOMMERCE"
+        "PRESTAMOS EN SUCURSAL"
       ],
       "variants": 7
     },
